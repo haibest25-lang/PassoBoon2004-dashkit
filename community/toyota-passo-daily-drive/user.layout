@@ -15,8 +15,8 @@
         <item id="FuelLevel" type="bar" units="below" size="large" bars-count="20"
               border-width="2" transparent="false" colored-value="true" red-green="20,50"
               text-evaluator='$${svaluef("FuelInTank"; 1)}L / $${svaluef("FuelLevel"; 0)}%'/>
-        <item id="Speed" type="roundbar" units="below" radius="90" start-angle="45" end-angle="315"
-              bars-count="20" item-size="14" transparent="false" border-width="1" colored-value="true"/>
+        <item id="Speed" type="roundbar" units="below" radius="220" start-angle="45" end-angle="315"
+              bars-count="24" item-size="18" transparent="false" border-width="1" colored-value="true"/>
         <grid rows="50, 50" cols="100">
           <item id="ShiftPositionEstimated" type="text" size="huge"/>
           <grid rows="50, 50" cols="50, 50">
@@ -26,8 +26,8 @@
             <item id="Oxygen_b1s2_stft" type="text" size="normal" units="below"/>
           </grid>
         </grid>
-        <item id="RPM" type="roundbar" units="below" radius="90" start-angle="45" end-angle="315"
-              bars-count="20" item-size="14" transparent="false" border-width="1"
+        <item id="RPM" type="roundbar" units="below" radius="220" start-angle="45" end-angle="315"
+              bars-count="24" item-size="18" transparent="false" border-width="1"
               colored-value="true" red-green="90,40"/>
         <item id="CoolantTemp" type="bar" units="below" size="large" bars-count="20"
               border-width="2" transparent="false" colored-value="true" red-green="100,70"/>
