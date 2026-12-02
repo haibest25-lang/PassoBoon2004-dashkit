@@ -2,15 +2,21 @@
 <ui>
   <section name="drive" title="Passo" optional="true" order="10">
     <grid rows="12, 48, 40" cols="100">
+
+      <!-- TOP STATUS BAR -->
       <grid rows="100" cols="30, 40, 30">
         <item type="text" text="PASSO" size="large"/>
         <item id="Time" type="text" size="huge"/>
         <item id="ELMStatus" type="text" size="normal"/>
       </grid>
+
+      <!-- MIDDLE ROW: FUEL LEVEL | SPEED | GEAR & O2 | RPM | COOLANT -->
       <grid rows="100" cols="15, 25, 20, 25, 15">
-        <item id="FuelLevel" type="bar" units="below"
+        <item id="FuelLevel" type="bar" units="below" size="large" bars-count="20"
+              border-width="2" transparent="false" colored-value="true" red-green="20,50"
               text-evaluator='$${svaluef("FuelInTank"; 1)}L / $${svaluef("FuelLevel"; 0)}%'/>
-        <item id="Speed" type="roundbar" units="below"/>
+        <item id="Speed" type="roundbar" units="below" radius="90" start-angle="45" end-angle="315"
+              bars-count="20" item-size="14" transparent="false" border-width="1" colored-value="true"/>
         <grid rows="50, 50" cols="100">
           <item id="ShiftPositionEstimated" type="text" size="huge"/>
           <grid rows="50, 50" cols="50, 50">
@@ -20,9 +26,14 @@
             <item id="Oxygen_b1s2_stft" type="text" size="normal" units="below"/>
           </grid>
         </grid>
-        <item id="RPM" type="roundbar" units="below"/>
-        <item id="CoolantTemp" type="bar" units="below"/>
+        <item id="RPM" type="roundbar" units="below" radius="90" start-angle="45" end-angle="315"
+              bars-count="20" item-size="14" transparent="false" border-width="1"
+              colored-value="true" red-green="90,40"/>
+        <item id="CoolantTemp" type="bar" units="below" size="large" bars-count="20"
+              border-width="2" transparent="false" colored-value="true" red-green="100,70"/>
       </grid>
+
+      <!-- BOTTOM ROW: FUEL USED | TRIP DISTANCE | BATTERY & INJ/THROTTLE | TRIP AVG | INSTANT FUEL -->
       <grid rows="100" cols="18, 22, 20, 20, 20">
         <item id="FuelConsumed" type="text" size="large" units="below"/>
         <item id="DistanceRun" type="text" size="large" units="below"/>
@@ -36,6 +47,7 @@
         <item id="FuelEconomy_trip" type="text" size="large" units="below"/>
         <item id="FuelEconomy_instant" type="text" size="large" units="below"/>
       </grid>
+
     </grid>
   </section>
 </ui>
